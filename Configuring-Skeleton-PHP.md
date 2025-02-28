@@ -1,6 +1,8 @@
 ## Configuring
 To configure Skeleton PHP there is an example.config.json in the root of the folder, this will need to be renamed to config.json in order for you to have mysql database access.
 
+Currently Skeleton PHP only supports mySQL connections, eventually I may add other connection types in.
+
 ##Explaining config.json
 
 ### Host Name
