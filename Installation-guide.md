@@ -1,4 +1,4 @@
-# Downloading a Project from GitHub, Unzipping It, and Copying It to a Folder
+# Downloading the Project from GitHub, Unzipping It, and Copying It to a Folder
 ## Step 1: Download the Latest release from GitHub
 Navigate to the GitHub Repository: Open your web browser and go to the [releases](https://github.com/Skeleton-PHP/SkeletonPHP/releases) page.
 
